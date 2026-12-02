@@ -1,0 +1,3 @@
+#!/bin/sh
+# C compiler wrapper that records CFG ground truth. Real compiler: $GT_REAL_CC (default gcc).
+exec python3 "$(dirname "$0")/../src/recfg/gt/cc.py" "${GT_REAL_CC:-gcc}" "$@"
