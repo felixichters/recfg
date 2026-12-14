@@ -1,0 +1,355 @@
+{
+ "binary": "switch_sparse",
+ "producer": "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0",
+ "functions": [
+  {
+   "name": "_start",
+   "ranges": [
+    [
+     4192,
+     4226
+    ]
+   ],
+   "covered": false,
+   "noreturn": false
+  },
+  {
+   "name": "classify",
+   "ranges": [
+    [
+     4425,
+     4581
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "main",
+   "ranges": [
+    [
+     4581,
+     4654
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  }
+ ],
+ "masked_ranges": [
+  [
+   4192,
+   4226
+  ]
+ ],
+ "blocks": [
+  [
+   4425,
+   4441
+  ],
+  [
+   4441,
+   4450
+  ],
+  [
+   4450,
+   4459
+  ],
+  [
+   4459,
+   4468
+  ],
+  [
+   4468,
+   4477
+  ],
+  [
+   4477,
+   4486
+  ],
+  [
+   4486,
+   4495
+  ],
+  [
+   4495,
+   4504
+  ],
+  [
+   4504,
+   4510
+  ],
+  [
+   4510,
+   4516
+  ],
+  [
+   4516,
+   4518
+  ],
+  [
+   4518,
+   4527
+  ],
+  [
+   4527,
+   4536
+  ],
+  [
+   4536,
+   4545
+  ],
+  [
+   4545,
+   4554
+  ],
+  [
+   4554,
+   4563
+  ],
+  [
+   4563,
+   4572
+  ],
+  [
+   4572,
+   4579
+  ],
+  [
+   4579,
+   4581
+  ],
+  [
+   4581,
+   4602
+  ],
+  [
+   4602,
+   4621
+  ],
+  [
+   4621,
+   4623
+  ],
+  [
+   4623,
+   4626
+  ],
+  [
+   4626,
+   4639
+  ],
+  [
+   4639,
+   4647
+  ],
+  [
+   4647,
+   4654
+  ]
+ ],
+ "unreachable_blocks": [],
+ "edges": [
+  {
+   "src": 4439,
+   "dst": 4563,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4439,
+   "dst": 4441,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4448,
+   "dst": 4572,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4448,
+   "dst": 4450,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4457,
+   "dst": 4554,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4457,
+   "dst": 4459,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4466,
+   "dst": 4572,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4466,
+   "dst": 4468,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4475,
+   "dst": 4545,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4475,
+   "dst": 4477,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4484,
+   "dst": 4572,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4484,
+   "dst": 4486,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4493,
+   "dst": 4536,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4493,
+   "dst": 4495,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4502,
+   "dst": 4572,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4502,
+   "dst": 4504,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4508,
+   "dst": 4518,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4508,
+   "dst": 4510,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4514,
+   "dst": 4527,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4514,
+   "dst": 4516,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4516,
+   "dst": 4572,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4525,
+   "dst": 4579,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4534,
+   "dst": 4579,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4543,
+   "dst": 4579,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4552,
+   "dst": 4579,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4561,
+   "dst": 4579,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4570,
+   "dst": 4579,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4572,
+   "dst": 4579,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4580,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4600,
+   "dst": 4623,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4600,
+   "dst": 4602,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4616,
+   "dst": 4160,
+   "kind": "CALL"
+  },
+  {
+   "src": 4616,
+   "dst": 4621,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4621,
+   "dst": 4626,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4623,
+   "dst": 4626,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4634,
+   "dst": 4425,
+   "kind": "CALL"
+  },
+  {
+   "src": 4634,
+   "dst": 4639,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4642,
+   "dst": 4144,
+   "kind": "CALL"
+  },
+  {
+   "src": 4642,
+   "dst": 4647,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4653,
+   "dst": null,
+   "kind": "RET"
+  }
+ ],
+ "warnings": []
+}

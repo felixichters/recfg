@@ -1,0 +1,222 @@
+{
+ "binary": "switch_sparse",
+ "producer": "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0",
+ "functions": [
+  {
+   "name": "main",
+   "ranges": [
+    [
+     4192,
+     4239
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "_start",
+   "ranges": [
+    [
+     4240,
+     4274
+    ]
+   ],
+   "covered": false,
+   "noreturn": false
+  },
+  {
+   "name": "classify",
+   "ranges": [
+    [
+     4480,
+     4600
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  }
+ ],
+ "masked_ranges": [
+  [
+   4240,
+   4274
+  ]
+ ],
+ "blocks": [
+  [
+   4192,
+   4201
+  ],
+  [
+   4201,
+   4217
+  ],
+  [
+   4217,
+   4219
+  ],
+  [
+   4219,
+   4224
+  ],
+  [
+   4224,
+   4232
+  ],
+  [
+   4232,
+   4239
+  ],
+  [
+   4480,
+   4495
+  ],
+  [
+   4495,
+   4497
+  ],
+  [
+   4497,
+   4509
+  ],
+  [
+   4509,
+   4524
+  ],
+  [
+   4524,
+   4525
+  ],
+  [
+   4528,
+   4550
+  ],
+  [
+   4560,
+   4575
+  ],
+  [
+   4575,
+   4600
+  ]
+ ],
+ "unreachable_blocks": [],
+ "edges": [
+  {
+   "src": 4199,
+   "dst": 4219,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4199,
+   "dst": 4201,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4212,
+   "dst": 4160,
+   "kind": "CALL"
+  },
+  {
+   "src": 4212,
+   "dst": 4217,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4217,
+   "dst": 4219,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4219,
+   "dst": 4480,
+   "kind": "CALL"
+  },
+  {
+   "src": 4219,
+   "dst": 4224,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4227,
+   "dst": 4144,
+   "kind": "CALL"
+  },
+  {
+   "src": 4227,
+   "dst": 4232,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4238,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4493,
+   "dst": 4524,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4493,
+   "dst": 4495,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4495,
+   "dst": 4560,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4495,
+   "dst": 4497,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4507,
+   "dst": 4524,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4507,
+   "dst": 4509,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4522,
+   "dst": 4528,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4522,
+   "dst": 4524,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4524,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4549,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4573,
+   "dst": 4524,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4573,
+   "dst": 4575,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4599,
+   "dst": null,
+   "kind": "RET"
+  }
+ ],
+ "warnings": []
+}

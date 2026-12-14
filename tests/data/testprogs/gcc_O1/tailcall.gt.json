@@ -1,0 +1,466 @@
+{
+ "binary": "tailcall",
+ "producer": "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0",
+ "functions": [
+  {
+   "name": "_start",
+   "ranges": [
+    [
+     4192,
+     4226
+    ]
+   ],
+   "covered": false,
+   "noreturn": false
+  },
+  {
+   "name": "callee",
+   "ranges": [
+    [
+     4425,
+     4452
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "direct_tail",
+   "ranges": [
+    [
+     4452,
+     4469
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "cond_tail",
+   "ranges": [
+    [
+     4469,
+     4490
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "other",
+   "ranges": [
+    [
+     4490,
+     4517
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "choose_tail",
+   "ranges": [
+    [
+     4517,
+     4543
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "not_tail",
+   "ranges": [
+    [
+     4543,
+     4596
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "main",
+   "ranges": [
+    [
+     4596,
+     4715
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  }
+ ],
+ "masked_ranges": [
+  [
+   4192,
+   4226
+  ]
+ ],
+ "blocks": [
+  [
+   4425,
+   4447
+  ],
+  [
+   4447,
+   4452
+  ],
+  [
+   4452,
+   4464
+  ],
+  [
+   4464,
+   4469
+  ],
+  [
+   4469,
+   4475
+  ],
+  [
+   4475,
+   4476
+  ],
+  [
+   4476,
+   4485
+  ],
+  [
+   4485,
+   4490
+  ],
+  [
+   4490,
+   4512
+  ],
+  [
+   4512,
+   4517
+  ],
+  [
+   4517,
+   4526
+  ],
+  [
+   4526,
+   4531
+  ],
+  [
+   4531,
+   4536
+  ],
+  [
+   4536,
+   4541
+  ],
+  [
+   4541,
+   4543
+  ],
+  [
+   4543,
+   4551
+  ],
+  [
+   4551,
+   4564
+  ],
+  [
+   4564,
+   4571
+  ],
+  [
+   4571,
+   4581
+  ],
+  [
+   4581,
+   4589
+  ],
+  [
+   4589,
+   4596
+  ],
+  [
+   4596,
+   4613
+  ],
+  [
+   4613,
+   4620
+  ],
+  [
+   4620,
+   4630
+  ],
+  [
+   4630,
+   4640
+  ],
+  [
+   4640,
+   4649
+  ],
+  [
+   4649,
+   4676
+  ],
+  [
+   4676,
+   4692
+  ],
+  [
+   4692,
+   4711
+  ],
+  [
+   4711,
+   4715
+  ]
+ ],
+ "unreachable_blocks": [],
+ "edges": [
+  {
+   "src": 4442,
+   "dst": 4144,
+   "kind": "CALL"
+  },
+  {
+   "src": 4442,
+   "dst": 4447,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4451,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4459,
+   "dst": 4425,
+   "kind": "CALL"
+  },
+  {
+   "src": 4459,
+   "dst": 4464,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4468,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4473,
+   "dst": 4476,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4473,
+   "dst": 4475,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4475,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4480,
+   "dst": 4425,
+   "kind": "CALL"
+  },
+  {
+   "src": 4480,
+   "dst": 4485,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4489,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4507,
+   "dst": 4144,
+   "kind": "CALL"
+  },
+  {
+   "src": 4507,
+   "dst": 4512,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4516,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4524,
+   "dst": 4536,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4524,
+   "dst": 4526,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4526,
+   "dst": 4490,
+   "kind": "CALL"
+  },
+  {
+   "src": 4526,
+   "dst": 4531,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4535,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4536,
+   "dst": 4425,
+   "kind": "CALL"
+  },
+  {
+   "src": 4536,
+   "dst": 4541,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4541,
+   "dst": 4531,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4549,
+   "dst": 4589,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4549,
+   "dst": 4551,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4559,
+   "dst": 4564,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4566,
+   "dst": 4425,
+   "kind": "CALL"
+  },
+  {
+   "src": 4566,
+   "dst": 4571,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4579,
+   "dst": 4564,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4579,
+   "dst": 4581,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4588,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4594,
+   "dst": 4581,
+   "kind": "JUMP"
+  },
+  {
+   "src": 4611,
+   "dst": 4692,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4611,
+   "dst": 4613,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4615,
+   "dst": 4543,
+   "kind": "CALL"
+  },
+  {
+   "src": 4615,
+   "dst": 4620,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4625,
+   "dst": 4517,
+   "kind": "CALL"
+  },
+  {
+   "src": 4625,
+   "dst": 4630,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4635,
+   "dst": 4469,
+   "kind": "CALL"
+  },
+  {
+   "src": 4635,
+   "dst": 4640,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4644,
+   "dst": 4452,
+   "kind": "CALL"
+  },
+  {
+   "src": 4644,
+   "dst": 4649,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4671,
+   "dst": 4144,
+   "kind": "CALL"
+  },
+  {
+   "src": 4671,
+   "dst": 4676,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4691,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4706,
+   "dst": 4160,
+   "kind": "CALL"
+  },
+  {
+   "src": 4706,
+   "dst": 4711,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4713,
+   "dst": 4613,
+   "kind": "JUMP"
+  }
+ ],
+ "warnings": []
+}

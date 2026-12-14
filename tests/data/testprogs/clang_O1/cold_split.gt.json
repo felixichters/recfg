@@ -1,0 +1,254 @@
+{
+ "binary": "cold_split",
+ "producer": "GCC: (Debian 12.2.0-14+deb12u1) 12.2.0\nDebian clang version 14.0.6",
+ "functions": [
+  {
+   "name": "_start",
+   "ranges": [
+    [
+     4240,
+     4274
+    ]
+   ],
+   "covered": false,
+   "noreturn": false
+  },
+  {
+   "name": "process",
+   "ranges": [
+    [
+     4480,
+     4549
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  },
+  {
+   "name": "main",
+   "ranges": [
+    [
+     4560,
+     4716
+    ]
+   ],
+   "covered": true,
+   "noreturn": false
+  }
+ ],
+ "masked_ranges": [
+  [
+   4240,
+   4274
+  ]
+ ],
+ "blocks": [
+  [
+   4480,
+   4485
+  ],
+  [
+   4485,
+   4496
+  ],
+  [
+   4496,
+   4503
+  ],
+  [
+   4503,
+   4514
+  ],
+  [
+   4514,
+   4516
+  ],
+  [
+   4516,
+   4520
+  ],
+  [
+   4520,
+   4544
+  ],
+  [
+   4544,
+   4549
+  ],
+  [
+   4560,
+   4601
+  ],
+  [
+   4601,
+   4624
+  ],
+  [
+   4624,
+   4640
+  ],
+  [
+   4640,
+   4655
+  ],
+  [
+   4655,
+   4666
+  ],
+  [
+   4666,
+   4682
+  ],
+  [
+   4682,
+   4698
+  ],
+  [
+   4698,
+   4711
+  ],
+  [
+   4711,
+   4716
+  ]
+ ],
+ "unreachable_blocks": [],
+ "edges": [
+  {
+   "src": 4483,
+   "dst": 4516,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4483,
+   "dst": 4485,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4491,
+   "dst": 4496,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4501,
+   "dst": 4520,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4501,
+   "dst": 4503,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4512,
+   "dst": 4496,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4512,
+   "dst": 4514,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4515,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4519,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4539,
+   "dst": 4192,
+   "kind": "CALL"
+  },
+  {
+   "src": 4539,
+   "dst": 4544,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4544,
+   "dst": 4144,
+   "kind": "CALL"
+  },
+  {
+   "src": 4599,
+   "dst": 4655,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4599,
+   "dst": 4601,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4619,
+   "dst": 4624,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4635,
+   "dst": 4208,
+   "kind": "CALL"
+  },
+  {
+   "src": 4635,
+   "dst": 4640,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4653,
+   "dst": 4624,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4653,
+   "dst": 4655,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4661,
+   "dst": 4480,
+   "kind": "CALL"
+  },
+  {
+   "src": 4661,
+   "dst": 4666,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4677,
+   "dst": 4176,
+   "kind": "CALL"
+  },
+  {
+   "src": 4677,
+   "dst": 4682,
+   "kind": "CALL_RETURN"
+  },
+  {
+   "src": 4696,
+   "dst": 4711,
+   "kind": "COND_TAKEN"
+  },
+  {
+   "src": 4696,
+   "dst": 4698,
+   "kind": "FALLTHROUGH"
+  },
+  {
+   "src": 4710,
+   "dst": null,
+   "kind": "RET"
+  },
+  {
+   "src": 4711,
+   "dst": 4160,
+   "kind": "CALL"
+  }
+ ],
+ "warnings": []
+}
