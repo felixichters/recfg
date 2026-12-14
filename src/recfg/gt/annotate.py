@@ -8,6 +8,7 @@ they end up in `.symtab`, so the linked binary carries its own ground truth.
     .Lgt_<tu>_IJ_<n>_T<k>            before an indirect jmp through jump table k
     .Lgt_<tu>_IJ_<n>_TN              before an indirect jmp without a table (indirect tail call)
     .Lgt_<tu>_TC_<n>                 before a direct jmp/jcc to another function (tail call)
+    .Lgt_<tu>_FN_<n>                 at the start of every function part (marks code we have ground truth for)
 
 Standard library only, since it runs inside the compiler wrapper.
 """
@@ -94,9 +95,11 @@ def _is_jcc(mnemonic: str) -> bool:
     return mnemonic.split()[-1].startswith("j") and not _is_jmp(mnemonic)
 
 
-def _scan(lines: list[str]) -> tuple[list[Instruction], list[JumpTable]]:
-    """Collect instructions (with their logical function) and jump tables."""
+def _scan(lines: list[str]) -> tuple[list[Instruction], list[JumpTable], list[int]]:
+    """Collect instructions (with their logical function), jump tables and function-start lines."""
     section, prev_section, stack = ".text", ".text", []
+    declared_funcs: set[str] = set()
+    func_starts: list[int] = []
     func: str | None = None
     code_labels: dict[str, str | None] = {}
     instructions: list[Instruction] = []
@@ -120,6 +123,7 @@ def _scan(lines: list[str]) -> tuple[list[Instruction], list[JumpTable]]:
             continue
 
         if m := _TYPE_FUNC.match(line):
+            declared_funcs.add(m.group(1))
             func = logical_function(m.group(1))
             continue
 
@@ -128,6 +132,8 @@ def _scan(lines: list[str]) -> tuple[list[Instruction], list[JumpTable]]:
             if _is_code_section(section):
                 if not label.startswith(".L"):
                     func = logical_function(label)
+                    if label in declared_funcs:
+                        func_starts.append(i)
                 code_labels[label] = func
             elif not section.startswith(_NON_TABLE_SECTIONS):
                 table, data_label = None, (label, i)
@@ -162,19 +168,21 @@ def _scan(lines: list[str]) -> tuple[list[Instruction], list[JumpTable]]:
         if len(funcs) == 1 and "<missing>" not in funcs:
             t.function, t.index = funcs.pop(), len(jump_tables)
             jump_tables.append(t)
-    return instructions, jump_tables
+    return instructions, jump_tables, func_starts
 
 
 def annotate(asm: str, tu: str) -> tuple[str, AnnotationReport]:
     """Insert marker labels into assembly text."""
     lines = asm.splitlines()
     is_clang = any(".ident" in line and "clang" in line for line in lines)  # only Clang writes `# TAILCALL`
-    instructions, tables = _scan(lines)
+    instructions, tables, func_starts = _scan(lines)
     by_label = {t.label: t for t in tables}
     before: dict[int, list[str]] = {}
     after: dict[int, list[str]] = {}
     warnings: list[str] = []
 
+    for n, line_no in enumerate(func_starts):
+        after.setdefault(line_no, []).append(f"{MARKER_PREFIX}{tu}_FN_{n}")
     for t in tables:
         if t.fmt == "R4X":
             warnings.append(f"table {t.label}: entries relative to another label, unsupported")

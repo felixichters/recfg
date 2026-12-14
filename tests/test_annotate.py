@@ -83,7 +83,7 @@ def test_logical_function():
 
 def test_gcc_jump_table_cold_part_and_tail_call():
     out, rep = annotate(GCC_SWITCH_WITH_COLD, "t")
-    assert _markers(out) == [".Lgt_t_IJ_0_T0", ".Lgt_t_JT_0_R4_2", ".Lgt_t_TC_0"]
+    assert _markers(out) == [".Lgt_t_FN_0", ".Lgt_t_IJ_0_T0", ".Lgt_t_JT_0_R4_2", ".Lgt_t_TC_0", ".Lgt_t_FN_1"]
     assert rep.tables[0].function == "dispatch"
     # `ja .L12` into dispatch.cold is intra-procedural, not a tail call
     assert [t for _, t in rep.tail_calls] == ["callee"]
@@ -93,6 +93,8 @@ def test_gcc_jump_table_cold_part_and_tail_call():
 def test_markers_are_placed_at_the_right_lines():
     out, _ = annotate(GCC_SWITCH_WITH_COLD, "t")
     lines = out.splitlines()
+    assert lines[lines.index(".Lgt_t_FN_0:") - 1] == "dispatch:"
+    assert lines[lines.index(".Lgt_t_FN_1:") - 1] == "dispatch.cold:"
     assert lines[lines.index(".Lgt_t_IJ_0_T0:") + 1] == "\tjmp\t*%rdi"
     assert lines[lines.index(".Lgt_t_JT_0_R4_2:") - 1] == ".L4:"
 
